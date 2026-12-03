@@ -41,7 +41,6 @@ perms = permutations(char_counts.keys())
 
 best_length = 0
 for perm in perms:
-    print(perm)
     new_prog = []
 
     for c in perm:
